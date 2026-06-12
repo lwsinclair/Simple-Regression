@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_simple_regression",
+  "source_file": "Simple regression.sas",
+  "source_blob_sha": "51e41faa53ad838300bffd7c7d9315b2db47e6ac",
+  "source_commit": "51e41faa53ad838300bffd7c7d9315b2db47e6ac",
+  "tier": "real_data",
+  "notes": "PROC REG simple linear regression: satis ~ Recommend from the HBAT textbook dataset (Hair et al. Multivariate Data Analysis). ODS RTF output and PROC GPLOT removed (display-only); PROC REG logic, MODEL statement, and OUTPUT statement retained verbatim. Mock HBAT data (30 rows) constructed inline matching the variable structure the script expects."
+}
